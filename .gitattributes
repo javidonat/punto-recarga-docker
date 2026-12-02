@@ -1,0 +1,2 @@
+# El script se ejecuta dentro de Linux (contenedor de MongoDB): finales de línea LF
+*.sh text eol=lf
