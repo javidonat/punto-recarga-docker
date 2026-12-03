@@ -22,6 +22,8 @@ Solo hace falta tener Docker con Docker Compose. No hay que instalar Node.js ni 
 
 Cuando esté en marcha, la aplicación se abre en http://localhost:3000
 
+Para entrar como administrador sin registrarse: admin@recarga.com con la contraseña 1234.
+
 ## Cómo pararlo
 
 Para pararlo se usa docker compose down. Los datos se guardan en un volumen, así que no se pierden al parar. Si quieres borrarlos y volver a los datos iniciales, usa docker compose down -v.
