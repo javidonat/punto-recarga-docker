@@ -1,6 +1,5 @@
 #!/bin/bash
-# Se ejecuta SOLO la primera vez que arranca el contenedor (volumen vacío).
-# Restaura la copia de la base de datos "punto-recarga" (todas sus colecciones).
+# Carga la copia de la base de datos hecha con mongodump
 set -e
 
 mongorestore \

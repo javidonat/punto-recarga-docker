@@ -1,4 +1,4 @@
-# Publica las dos imágenes en ghcr.io cada vez que se sube una etiqueta tipo v1.1
+# Publica las imágenes en ghcr.io al subir una etiqueta v*
 name: Publicar imágenes
 
 on:
@@ -31,7 +31,6 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
-      # La versión es el nombre de la etiqueta sin la v (v1.1 -> 1.1)
       - name: Calcular la versión de la app
         id: meta-app
         uses: docker/metadata-action@v5
