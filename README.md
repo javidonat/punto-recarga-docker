@@ -4,8 +4,8 @@ Aplicación web para gestionar los turnos de los puntos de recarga. El backend e
 
 Las imágenes están publicadas en GitHub Container Registry:
 
-- `ghcr.io/javidonat/punto-recarga-app:1.0`: la aplicación, backend y frontend juntos.
-- `ghcr.io/javidonat/punto-recarga-mongo:1.0`: MongoDB 7.0 con los datos iniciales ya cargados.
+- ghcr.io/javidonat/punto-recarga-app:1.0: la aplicación, backend y frontend juntos.
+- ghcr.io/javidonat/punto-recarga-mongo:1.0: MongoDB 7.0 con los datos iniciales ya cargados.
 
 ## Requisitos
 
@@ -13,22 +13,15 @@ Solo hace falta tener Docker con Docker Compose. No hay que instalar Node.js ni 
 
 ## Cómo arrancarlo
 
-```bash
-git clone https://github.com/javidonat/punto-recarga-docker.git
-cd punto-recarga-docker
-cp .env.example .env
-docker compose pull
-docker compose up -d
-```
-
-Antes de arrancar, edita el archivo `.env` y pon tus propias claves.
+1. git clone https://github.com/javidonat/punto-recarga-docker.git
+2. cd punto-recarga-docker
+3. cp .env.example .env
+4. Edita el archivo .env y pon tus propias claves.
+5. docker compose pull
+6. docker compose up -d
 
 Cuando esté en marcha, la aplicación se abre en http://localhost:3000
 
 ## Cómo pararlo
 
-```bash
-docker compose down
-```
-
-Los datos se guardan en un volumen, así que no se pierden al parar. Si quieres borrarlos y volver a los datos iniciales, usa `docker compose down -v`.
+Para pararlo se usa docker compose down. Los datos se guardan en un volumen, así que no se pierden al parar. Si quieres borrarlos y volver a los datos iniciales, usa docker compose down -v.
